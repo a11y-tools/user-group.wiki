@@ -1,0 +1,13 @@
+Welcome to the user-group wiki!
+Open Source Web Accessibility Tools User Group
+
+The Open Source Web Accessibility Tools User Group seeks input and feedback from designers, developers and web accessibility evaluators interested in open source tools. The goal of the group is to guide and support the development and testing of open source web accessibility evaluation and inspection tools that help people understand best practices in the use of HTML, ARIA and SVG for creating accessible web resources.
+
+The group is restarting and the first meeting of the group will be on April 14th, open to anyone. Please see the AITG calendar for more information.
+Past and Current Projects
+
+* [Functional Accessibility Evaluator (FAE)](https://fae.disability.illinois.edu), a web application for evaluating websites
+* [AInspector WCAG](https://addons.mozilla.org/en-US/firefox/addon/ainspector-wcag/), a Firefox browser extension for evaluating a web page
+* [Accessibility Bookmarklets](https://accessibleit.disability.illinois.edu/tools/accessibility-bookmarklets/), visualization tools developed in conjunction with Pixo
+* [A11yFirst for CKEditor](https://accessibleit.disability.illinois.edu/tools/a11yfirst/), used for CMS authoring of accessible content
+* [SkipTo.js](https://github.com/a11y-tools/skipto), used to support keyboard navigation of web pages.

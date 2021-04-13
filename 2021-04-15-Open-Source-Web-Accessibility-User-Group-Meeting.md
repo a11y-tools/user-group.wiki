@@ -16,3 +16,4 @@
 * Single page applications (e.g. URL does not describe a unique resource)
 * Lazy loading of website
 * Password protected websites
+* Use of web components

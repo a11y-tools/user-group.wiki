@@ -6,7 +6,11 @@
 
 ## FAE Current Issues
 
-### Evlauation Library Updates
+### Evaluation Library Updates
 * ARIA 1.2
 * WCAG 2.1
 * Web Components (e.g. Shadow DOM)
+
+### Changing Nature of the Web
+* Infinite scrolling
+* Single page applications (e.g. URL does not describe a unique resource)

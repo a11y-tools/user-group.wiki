@@ -23,3 +23,10 @@
 * Lazy loading of website
 * Password protected websites
 * Use of web components
+
+### Maintence of the Server
+* Security patches
+* Django/Python updates
+
+### Future of FAE
+* Limited resources 

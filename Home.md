@@ -1,5 +1,4 @@
-Welcome to the user-group wiki!
-Open Source Web Accessibility Tools User Group
+# Open Source Web Accessibility Tools User Group
 
 The Open Source Web Accessibility Tools User Group seeks input and feedback from designers, developers and web accessibility evaluators interested in open source tools. The goal of the group is to guide and support the development and testing of open source web accessibility evaluation and inspection tools that help people understand best practices in the use of HTML, ARIA and SVG for creating accessible web resources.
 

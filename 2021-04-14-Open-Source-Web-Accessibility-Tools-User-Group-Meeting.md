@@ -33,3 +33,5 @@
 * If people want FAE to continue it will need a new owner.
 * Current service will be maintained for at least another year.
 * Current subscriptions will be honored until the service is discontinued or changes ownership.
+* It is open source so people can run there own service.
+

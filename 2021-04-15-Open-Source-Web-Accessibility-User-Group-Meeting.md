@@ -6,6 +6,12 @@
 
 ## FAE Current Issues
 
+### Purpose of FAE
+* Raise awareness of WCAG 2.0 requirements
+* Help people understand the strengths and weaknesses of their website
+* Help people understand ARIA accessibility standard 
+* Analyze content at the end of "load" event
+
 ### Evaluation Library Updates
 * ARIA 1.2
 * WCAG 2.1

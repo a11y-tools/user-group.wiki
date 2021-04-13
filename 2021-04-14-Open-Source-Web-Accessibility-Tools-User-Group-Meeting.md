@@ -29,4 +29,7 @@
 * Django/Python updates
 
 ### Future of FAE
-* Limited resources 
+* Limited resources for development.
+* If people want FAE to continue it will need a new owner.
+* Current service will be maintained for at least another year.
+* Current subscriptions will be honored until the service is discontinued or changes ownership.

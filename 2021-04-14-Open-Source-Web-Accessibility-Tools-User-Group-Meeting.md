@@ -4,6 +4,8 @@
 * Discussion of the future of FAE and the FAE service.
 * Topics for next meeting.
 
+## Purpose of the Group
+
 ## FAE Current Issues
 
 ### Purpose of FAE

@@ -24,7 +24,7 @@
 * Password protected websites
 * Use of web components
 
-### Maintence of the Server
+### Maintenance of the Server
 * Security patches
 * Django/Python updates
 

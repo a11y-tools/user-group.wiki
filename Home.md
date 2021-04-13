@@ -11,3 +11,10 @@ Past and Current Projects
 * [Accessibility Bookmarklets](https://accessibleit.disability.illinois.edu/tools/accessibility-bookmarklets/), visualization tools developed in conjunction with Pixo
 * [A11yFirst for CKEditor](https://accessibleit.disability.illinois.edu/tools/a11yfirst/), used for CMS authoring of accessible content
 * [SkipTo.js](https://github.com/a11y-tools/skipto), used to support keyboard navigation of web pages.
+
+## Email Discussion List
+
+Anyone interested in open source web accessibility inspection and evaluation tools is welcome to join.
+
+NOTE: Future announcements will use the following [Tools User Group e-mail list serve](https://lists.illinois.edu/lists/subscribe/oaa-tools-discussions), so please sign up if you are interested.
+

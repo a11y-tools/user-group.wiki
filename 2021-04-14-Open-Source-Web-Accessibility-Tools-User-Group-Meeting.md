@@ -38,4 +38,25 @@
 ## Notes
 * 19 people attending
 * Discussed FAE issues
-* 
+
+## Participants
+* Jon Gunderson, UIUC
+* Christy Blew, UIUC
+* Nick Hoyt, UIUC
+* Bryan Jonker, UIUC, Web Developer COE
+* Todd Nelson, UIUC, Web Content Mgmt System Support AITS
+* Diane Warthen, Montana Tech, Social Media Tech
+* Dick Detzner, UIUC, Web Designer AHS
+* Helen Zhou, UIUC Library Team, Web development
+* Abby Stahl UIC, Webmaster, Cultural Linguistics
+* Bill Hayward, UIC, Institutional Research
+* Jemma Ku, UIC, Technology, Dir of Disability
+* Scott Rozman, UIC, Web manager LAS
+* Terrill Thompson, Mgr IT Accessibility, UW
+* Elizabeth Rockett, Virginia, Gov't Contracting Work
+* Eddie Etsey, Iowa Athletics, CTO
+* Rob Fentris, Virginia Tech, Developer
+* Melissa Waller, ACES Web Developer
+* Elizabeth Shallenberger 
+* Lisa Martin
+

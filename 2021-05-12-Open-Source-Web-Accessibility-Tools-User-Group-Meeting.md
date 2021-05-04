@@ -8,12 +8,10 @@ https://illinois.zoom.us/j/82421980490?pwd=VTlXdUdDSUt2eVpSdXpvdkIvREE5dz09
 Meeting ID: 824 2198 0490
 Password: 006276
 
-One tap mobile
-+13126266799,,82421980490# US (Chicago)
-+17866351003,,82421980490# US (Miami)
+One tap mobile:
+* +13126266799,,82421980490# US (Chicago)
+* +17866351003,,82421980490# US (Miami)
 
-Dial by your location
-        +1 312 626 6799 US (Chicago)
 
 ## Agenda
 * Introductions

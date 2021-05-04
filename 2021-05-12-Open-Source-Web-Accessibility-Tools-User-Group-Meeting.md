@@ -5,9 +5,9 @@
 ## Join Zoom Meeting
 https://illinois.zoom.us/j/82421980490?pwd=VTlXdUdDSUt2eVpSdXpvdkIvREE5dz09
 
-Meeting ID: 824 2198 0490
+**Meeting ID:** 824 2198 0490
 
-Password: 006276
+**Password:** 006276
 
 One tap mobile:
 * +13126266799,,82421980490# US (Chicago)

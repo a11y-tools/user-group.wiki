@@ -1,6 +1,6 @@
-@Date:@ 5 May 2021
+**Date:** 5 May 2021
 
-@Time:@ 3:00pm Central Time USA (Chicago Local Time)
+**Time:** 3:00pm Central Time USA (Chicago Local Time)
 
 ## Join Zoom Meeting
 https://illinois.zoom.us/j/82421980490?pwd=VTlXdUdDSUt2eVpSdXpvdkIvREE5dz09

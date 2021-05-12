@@ -28,5 +28,5 @@ One tap mobile:
 * SkipTo extension for Firefox and Chrome
 * Topics for next meeting.
 
-## 
+## Notes
 

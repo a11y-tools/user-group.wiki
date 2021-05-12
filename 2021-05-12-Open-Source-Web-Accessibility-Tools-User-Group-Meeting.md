@@ -33,6 +33,12 @@ One tap mobile:
 * https://www.digitaldashboard.gov/content/accessibility-guidance
 * https://web.dev/about/
 
+### Next Steps with FAE
+* Upgrade to ARIA 1.2
+* WCAG 2.1 is not considered a requirement, but nice to have
+
+### SkipTo Extension
+* Demonstration by Nicholas Hoyt using screen share
 
 
 

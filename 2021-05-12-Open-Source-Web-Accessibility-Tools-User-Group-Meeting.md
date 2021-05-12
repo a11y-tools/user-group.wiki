@@ -29,4 +29,10 @@ One tap mobile:
 * Topics for next meeting.
 
 ## Notes
+* https://github.com/pa11y/pa11y
+* https://www.digitaldashboard.gov/content/accessibility-guidance
+* https://web.dev/about/
+
+
+
 

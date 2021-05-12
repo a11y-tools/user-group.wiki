@@ -19,7 +19,7 @@ One tap mobile:
 * Update on the future of FAE and the FAE service.
 * Updating evaluation library to support ARIA 1.2 specification
   * [Substantive changes since the WAI-ARIA 1.1](https://www.w3.org/TR/wai-aria-1.2/#substantive-changes-since-the-last-public-working-draft)
-  * [Deprecation of some global properties and states] (https://www.w3.org/TR/wai-aria-1.2/#global_states)
+  * [Deprecation of some global properties and states](https://www.w3.org/TR/wai-aria-1.2/#global_states)
 * Updating evaluation library to support new WCAG 2.1 double-A requirements 
   * [New Features in WCAG 2.1](https://www.w3.org/TR/WCAG21/#new-features-in-wcag-2-1)
   * 5 new Single-A requirements

@@ -1,6 +1,6 @@
 **Date:** 14 July 2021
 
-**Time:** 3:00pm Central Daylight Time USA (Chicago Local Time)
+**Time:** 2:00pm Central Daylight Time USA (Chicago Local Time)
 
 [Zoom Link](https://illinois.zoom.us/j/83544681392?pwd=YXdZOXB4SDZmWXdyTW9WdUdPY01adz09)
 

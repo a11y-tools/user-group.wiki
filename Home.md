@@ -13,7 +13,7 @@ Past and Current Projects
 
 ## SkipTo
 
-* [SkipTo.js script for web pages](https://github.com/a11y-tools/skipto), used to support keyboard navigation of web pages.
+* [SkipTo.js script for web pages](https://github.com/a11y-tools/skipto), replaces the traditional "Skip To Main" link on web pages to implement Bypass blocks requirement of WCAG.
 * [Skip to Landmarks and Headings extension for Chrome](https://chrome.google.com/webstore/detail/skip-to-landmarks-and-hea/fjkpbfcodhflpdildjbmdhhmcoplghgf)
 * [Skip to Landmarks and Headings extension for Firefox](https://addons.mozilla.org/en-US/firefox/addon/skipto)
 ## Email Discussion List

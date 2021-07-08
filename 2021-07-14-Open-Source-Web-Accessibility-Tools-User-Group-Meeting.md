@@ -11,7 +11,7 @@
   * [Deprecation of some global properties and states](https://www.w3.org/TR/wai-aria-1.2/#global_states)
   * Improving rules to meet authoring requirements of ARIA 1.2 specification
   * Updating supportive references to include ARIA 1.2 Authoring Practices, MDN and Web Fundamentals resources
-* Update on SkipTo extension for Firefox and Chrome
+* Update on "Skip to Landmarks and Headings" extension for Firefox and Chrome
   * [Chrome Extension](https://chrome.google.com/webstore/detail/skip-to-landmarks-and-hea/fjkpbfcodhflpdildjbmdhhmcoplghgf)
   * [Firefox Extension](https://addons.mozilla.org/en-US/firefox/addon/skipto)
   * Looking for translations 

@@ -11,7 +11,7 @@ Past and Current Projects
 * [Accessibility Bookmarklets](https://accessibleit.disability.illinois.edu/tools/accessibility-bookmarklets/), visualization tools developed in conjunction with Pixo
 * [A11yFirst for CKEditor](https://accessibleit.disability.illinois.edu/tools/a11yfirst/), used for CMS authoring of accessible content
 
-## SkipTo
+## SkipTo for supporting the WCAG Bypass Block requirements
 
 * [SkipTo.js script for web pages](https://github.com/a11y-tools/skipto), replaces the traditional "Skip To Main" link on web pages to implement Bypass blocks requirement of WCAG.
 * [Skip to Landmarks and Headings extension for Chrome](https://chrome.google.com/webstore/detail/skip-to-landmarks-and-hea/fjkpbfcodhflpdildjbmdhhmcoplghgf)

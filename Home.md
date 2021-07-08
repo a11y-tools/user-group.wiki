@@ -5,12 +5,17 @@ The Open Source Web Accessibility Tools User Group seeks input and feedback from
 The group is restarting and the first meeting of the group will be on April 14th, open to anyone. Please see the AITG calendar for more information.
 Past and Current Projects
 
+## Web Accessibility
 * [Functional Accessibility Evaluator (FAE)](https://fae.disability.illinois.edu), a web application for evaluating websites
 * [AInspector WCAG](https://addons.mozilla.org/en-US/firefox/addon/ainspector-wcag/), a Firefox browser extension for evaluating a web page
 * [Accessibility Bookmarklets](https://accessibleit.disability.illinois.edu/tools/accessibility-bookmarklets/), visualization tools developed in conjunction with Pixo
 * [A11yFirst for CKEditor](https://accessibleit.disability.illinois.edu/tools/a11yfirst/), used for CMS authoring of accessible content
-* [SkipTo.js](https://github.com/a11y-tools/skipto), used to support keyboard navigation of web pages.
 
+## SkipTo
+
+* [SkipTo.js script for web pages](https://github.com/a11y-tools/skipto), used to support keyboard navigation of web pages.
+* [Skip to Landmarks and Headings extension for Chrome](https://chrome.google.com/webstore/detail/skip-to-landmarks-and-hea/fjkpbfcodhflpdildjbmdhhmcoplghgf)
+* [Skip to Landmarks and Headings extension for Firefox](https://addons.mozilla.org/en-US/firefox/addon/skipto)
 ## Email Discussion List
 
 Anyone interested in open source web accessibility inspection and evaluation tools is welcome to join.

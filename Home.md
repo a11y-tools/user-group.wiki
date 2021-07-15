@@ -20,7 +20,7 @@ The script can be included in web pages to implement the WCAG 2.0 Bypass Blocks 
 
 ## SkipTo Browser Extensions
 
-The SkipTo extensions provide people with disabilities there own capabilities to Bypass blocks of content on any web page using only the keyboard.  
+The SkipTo browser extensions provide people with disabilities their own capabilities to Bypass Blocks of content on any web page using only the keyboard to navigate to landmarks and headings on a web page.  Use the ALT+2 (Windows/Linux) or Option+2 (Mac) to open the SkipTo menu for a web page.  
 
 * [Chrome Extension: Skip to Landmarks and Headings extension](https://chrome.google.com/webstore/detail/skip-to-landmarks-and-hea/fjkpbfcodhflpdildjbmdhhmcoplghgf)
 * [Firefox Extension: Skip to Landmarks and Headings extension](https://addons.mozilla.org/en-US/firefox/addon/skipto)

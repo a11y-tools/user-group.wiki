@@ -13,7 +13,7 @@
   * Updating supportive references to include ARIA 1.2 Authoring Practices, MDN and Web Fundamentals resources
   * Testing on staging version of FAE:
     * [FAE self registration staging version](https://fae-self-reg-staging.disability.illinois.edu)
-    * [FAE Institutional Version (Shibboleth Authentication](https://fae-shibboleth-staging.disability.illinois.edu)
+    * [FAE Institutional Version (Shibboleth Authentication)](https://fae-shibboleth-staging.disability.illinois.edu)
 * Updates on "Skip to Landmarks and Headings" extension for Firefox and Chrome
   * [Chrome Extension](https://chrome.google.com/webstore/detail/skip-to-landmarks-and-hea/fjkpbfcodhflpdildjbmdhhmcoplghgf)
   * [Firefox Extension](https://addons.mozilla.org/en-US/firefox/addon/skipto)

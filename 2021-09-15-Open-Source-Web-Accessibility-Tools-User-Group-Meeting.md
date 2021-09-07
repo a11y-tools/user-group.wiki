@@ -4,7 +4,7 @@
 
 [Zoom Link](https://illinois.zoom.us/j/83544681392?pwd=YXdZOXB4SDZmWXdyTW9WdUdPY01adz09)
 
-## Agenda (Draft)
+## Agenda
 * Introductions
 * Updating evaluation library to support ARIA 1.2 specification
   * [Substantive changes since the WAI-ARIA 1.1](https://www.w3.org/TR/wai-aria-1.2/#substantive-changes-since-the-last-public-working-draft)

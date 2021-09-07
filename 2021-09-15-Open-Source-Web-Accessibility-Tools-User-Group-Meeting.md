@@ -14,6 +14,7 @@
   * Testing on staging version of FAE:
     * [FAE self registration staging version](https://fae-self-reg-staging.disability.illinois.edu)
     * [FAE Institutional Version (Shibboleth Authentication)](https://fae-shibboleth-staging.disability.illinois.edu)
+  * Need people to review updated rule messaging
 * Updates on "Skip to Landmarks and Headings" extension for Firefox and Chrome
   * [Chrome Extension](https://chrome.google.com/webstore/detail/skip-to-landmarks-and-hea/fjkpbfcodhflpdildjbmdhhmcoplghgf)
   * [Firefox Extension](https://addons.mozilla.org/en-US/firefox/addon/skipto)

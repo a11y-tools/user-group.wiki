@@ -24,6 +24,11 @@
     * AINspector WCAG should be installed.
   * Need people to review updated rule messaging
     * [Control 11: Submit and reset button labels must be unique ](https://fae-self-reg-staging.disability.illinois.edu/rulesets/CONTROL_11/)
+    * [Widget 7: Widgets must have owned elements](https://fae-self-reg-staging.disability.illinois.edu/rulesets/WIDGET_7/)
+    * []()
+    * []()
+    * []()
+    * []()
 * Updates on "Skip to Landmarks and Headings" extension for Firefox and Chrome
   * [Chrome Extension](https://chrome.google.com/webstore/detail/skip-to-landmarks-and-hea/fjkpbfcodhflpdildjbmdhhmcoplghgf)
   * [Firefox Extension](https://addons.mozilla.org/en-US/firefox/addon/skipto)

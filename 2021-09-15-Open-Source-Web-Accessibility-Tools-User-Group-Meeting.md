@@ -12,14 +12,16 @@
   * [Improving evaluation rules](https://github.com/ainspector/a11y-evaluation-library/wiki) to meet authoring requirements of ARIA 1.2 specification
   * Updating supportive references to include ARIA 1.2 Authoring Practices, MDN and Web Fundamentals resources
   * Testing on staging version of FAE:
-    * [FAE self registration staging version](https://fae-self-reg-staging.disability.illinois.edu)
-    * [FAE Institutional Version (Shibboleth Authentication)](https://fae-shibboleth-staging.disability.illinois.edu)
+    * [FAE self registration staging version](https://fae-self-reg-staging.disability.illinois.edu) (You can create an account if you don't have one)
+    * [FAE Institutional Version (Shibboleth Authentication)](https://fae-shibboleth-staging.disability.illinois.edu) (use your campus id/pas
   * Testing the Beta Version of AInspector WCAG 1.1:
+    * Removed the current version of AInspector WCAG 0.96 form your browser.
     * Download Zip file to your computer: https://github.com/ainspector/firefox-ainspector-wcag/blob/master/_ainspector_releases/ainspector-wcag-1.1.0.zip
     * Type in `about:debugging` into address bar of Firefox.
     * Select the `This Firefox` button in the upper left hand corner of the page.
     * Select the `Load Temporary Add-on..` button near the top of the page.
     * Load the zip file downloaded in the previous step.
+    * AINspector WCAG should be installed.
   * Need people to review updated rule messaging
 * Updates on "Skip to Landmarks and Headings" extension for Firefox and Chrome
   * [Chrome Extension](https://chrome.google.com/webstore/detail/skip-to-landmarks-and-hea/fjkpbfcodhflpdildjbmdhhmcoplghgf)

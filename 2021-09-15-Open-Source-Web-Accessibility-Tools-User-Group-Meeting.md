@@ -23,6 +23,7 @@
     * Load the zip file downloaded in the previous step.
     * AINspector WCAG should be installed.
   * Need people to review updated rule messaging
+    * [Control 11: Submit and reset button labels must be unique ](https://github.com/ainspector/firefox-ainspector-wcag/blob/master/_ainspector_releases/ainspector-wcag-1.1.0.zip)
 * Updates on "Skip to Landmarks and Headings" extension for Firefox and Chrome
   * [Chrome Extension](https://chrome.google.com/webstore/detail/skip-to-landmarks-and-hea/fjkpbfcodhflpdildjbmdhhmcoplghgf)
   * [Firefox Extension](https://addons.mozilla.org/en-US/firefox/addon/skipto)

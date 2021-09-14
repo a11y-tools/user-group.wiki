@@ -24,11 +24,14 @@
     * AINspector WCAG should be installed.
   * Need people to review updated rule messaging
     * [Control 11: Submit and reset button labels must be unique ](https://fae-self-reg-staging.disability.illinois.edu/rulesets/CONTROL_11/)
+    * [HTML 3: Role is not allowed](https://fae-self-reg-staging.disability.illinois.edu/rulesets/HTML_3/)
     * [Widget 7: Widgets must have owned elements](https://fae-self-reg-staging.disability.illinois.edu/rulesets/WIDGET_7/)
-    * []()
-    * []()
-    * []()
-    * []()
+    * [Widget 8: ](https://fae-self-reg-staging.disability.illinois.edu/rulesets/WIDGET_8/)
+    * [Widget 9: ](https://fae-self-reg-staging.disability.illinois.edu/rulesets/WIDGET_9/)
+    * [Widget 10: ](https://fae-self-reg-staging.disability.illinois.edu/rulesets/WIDGET_10/)
+    * [Widget 13: ](https://fae-self-reg-staging.disability.illinois.edu/rulesets/WIDGET_13/)
+    * [Widget 15: ](https://fae-self-reg-staging.disability.illinois.edu/rulesets/WIDGET_15/)
+    * [Widget 16: ](https://fae-self-reg-staging.disability.illinois.edu/rulesets/WIDGET_16/)
 * Updates on "Skip to Landmarks and Headings" extension for Firefox and Chrome
   * [Chrome Extension](https://chrome.google.com/webstore/detail/skip-to-landmarks-and-hea/fjkpbfcodhflpdildjbmdhhmcoplghgf)
   * [Firefox Extension](https://addons.mozilla.org/en-US/firefox/addon/skipto)

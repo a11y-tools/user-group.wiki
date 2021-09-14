@@ -32,11 +32,12 @@
     * [Widget 13: Role does not support accessible name.](https://fae-self-reg-staging.disability.illinois.edu/rulesets/WIDGET_13/)
     * [Widget 15: Remove deprecated ARIA attributes.](https://fae-self-reg-staging.disability.illinois.edu/rulesets/WIDGET_15/)
     * [Widget 16: Web component manual check.](https://fae-self-reg-staging.disability.illinois.edu/rulesets/WIDGET_16/)
-* Updates on "Skip to Landmarks and Headings" extension for Firefox and Chrome
+* Updates on "SkipTo: Landmarks and Headings" extension for Firefox and Chrome
   * [Chrome Extension](https://chrome.google.com/webstore/detail/skip-to-landmarks-and-hea/fjkpbfcodhflpdildjbmdhhmcoplghgf)
   * [Firefox Extension](https://addons.mozilla.org/en-US/firefox/addon/skipto)
-  * Looking for translations 
+  * Version 2.1 released ([Change Log for SkipTo extension](https://github.com/skipto/extension/blob/master/CHANGELOG.md))
   * Looking for reviews on Firefox add-ons and Chrome Web Store 
+  * Next steps with SkipTo
 * Topics for next meeting.
 
 ## Notes

@@ -15,7 +15,7 @@
     * [FAE self registration staging version](https://fae-self-reg-staging.disability.illinois.edu)
     * [FAE Institutional Version (Shibboleth Authentication)](https://fae-shibboleth-staging.disability.illinois.edu)
   * Testing the Beta Version of AInspector WCAG 1.1:
-    * Zip file to download: https://github.com/ainspector/firefox-ainspector-wcag/blob/master/_ainspector_releases/ainspector-wcag-1.1.0.zip
+    * Download Zip file to your computer: https://github.com/ainspector/firefox-ainspector-wcag/blob/master/_ainspector_releases/ainspector-wcag-1.1.0.zip
     * Type in `about:debugging` into address bar of Firefox.
     * Select the `This Firefox` button in the upper left hand corner of the page.
     * Select the `Load Temporary Add-on..` button near the top of the page.

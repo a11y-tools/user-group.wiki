@@ -22,16 +22,16 @@
     * Select the `Load Temporary Add-on..` button near the top of the page.
     * Load the zip file downloaded in the previous step.
     * AINspector WCAG should be installed.
-  * Need people to review updated rule messaging
+  * Need people to review updated updated and rule messaging:
     * [Control 11: Submit and reset button labels must be unique ](https://fae-self-reg-staging.disability.illinois.edu/rulesets/CONTROL_11/)
     * [HTML 3: Role is not allowed](https://fae-self-reg-staging.disability.illinois.edu/rulesets/HTML_3/)
     * [Widget 7: Widgets must have owned elements](https://fae-self-reg-staging.disability.illinois.edu/rulesets/WIDGET_7/)
-    * [Widget 8: ](https://fae-self-reg-staging.disability.illinois.edu/rulesets/WIDGET_8/)
-    * [Widget 9: ](https://fae-self-reg-staging.disability.illinois.edu/rulesets/WIDGET_9/)
-    * [Widget 10: ](https://fae-self-reg-staging.disability.illinois.edu/rulesets/WIDGET_10/)
-    * [Widget 13: ](https://fae-self-reg-staging.disability.illinois.edu/rulesets/WIDGET_13/)
-    * [Widget 15: ](https://fae-self-reg-staging.disability.illinois.edu/rulesets/WIDGET_15/)
-    * [Widget 16: ](https://fae-self-reg-staging.disability.illinois.edu/rulesets/WIDGET_16/)
+    * [Widget 8: Role must have parent](https://fae-self-reg-staging.disability.illinois.edu/rulesets/WIDGET_8/)
+    * [Widget 9: Only one owner](https://fae-self-reg-staging.disability.illinois.edu/rulesets/WIDGET_9/)
+    * [Widget 10: Value in range](https://fae-self-reg-staging.disability.illinois.edu/rulesets/WIDGET_10/)
+    * [Widget 13: Role does not support accessible name.](https://fae-self-reg-staging.disability.illinois.edu/rulesets/WIDGET_13/)
+    * [Widget 15: Remove deprecated ARIA attributes.](https://fae-self-reg-staging.disability.illinois.edu/rulesets/WIDGET_15/)
+    * [Widget 16: Web component manual check.](https://fae-self-reg-staging.disability.illinois.edu/rulesets/WIDGET_16/)
 * Updates on "Skip to Landmarks and Headings" extension for Firefox and Chrome
   * [Chrome Extension](https://chrome.google.com/webstore/detail/skip-to-landmarks-and-hea/fjkpbfcodhflpdildjbmdhhmcoplghgf)
   * [Firefox Extension](https://addons.mozilla.org/en-US/firefox/addon/skipto)

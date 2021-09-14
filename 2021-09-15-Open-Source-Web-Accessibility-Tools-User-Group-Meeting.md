@@ -21,7 +21,7 @@
     * Select the `This Firefox` button in the upper left hand corner of the page.
     * Select the `Load Temporary Add-on..` button near the top of the page.
     * Load the zip file downloaded in the previous step.
-    * AINspector WCAG should be installed.
+    * AInspector WCAG should be installed.
   * Need people to review updated updated and rule messaging:
     * [Control 11: Submit and reset button labels must be unique ](https://fae-self-reg-staging.disability.illinois.edu/rulesets/CONTROL_11/)
     * [HTML 3: Role is not allowed](https://fae-self-reg-staging.disability.illinois.edu/rulesets/HTML_3/)

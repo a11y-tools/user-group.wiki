@@ -18,12 +18,12 @@ The script can be included in web pages to implement the WCAG 2.0 Bypass Blocks 
 * [SkipTo.js script for web pages](https://github.com/a11y-tools/skipto), replaces the traditional "Skip To Main" link on web pages to implement Bypass blocks requirement of WCAG.
 * [CDN reference to the SkipTo.js Script]() insures you have the latest code and bug fixes.
 
-## SkipTo Browser Extensions
+## SkipTo Browser Extension
 
 The SkipTo browser extensions provide people with disabilities their own capabilities to Bypass Blocks of content on any web page using only the keyboard to navigate to landmarks and headings on a web page.  Use the ALT+2 (Windows/Linux) or Option+2 (Mac) to open the SkipTo menu for a web page.  
 
-* [Chrome Extension: Skip to Landmarks and Headings extension](https://chrome.google.com/webstore/detail/skip-to-landmarks-and-hea/fjkpbfcodhflpdildjbmdhhmcoplghgf)
-* [Firefox Extension: Skip to Landmarks and Headings extension](https://addons.mozilla.org/en-US/firefox/addon/skipto)
+* [Chrome Extension: SkipTo Landmarks & Headings extension](https://chrome.google.com/webstore/detail/skip-to-landmarks-and-hea/fjkpbfcodhflpdildjbmdhhmcoplghgf)
+* [Firefox Extension: SkipTo Landmarks & Headings extension](https://addons.mozilla.org/en-US/firefox/addon/skipto)
 ## Email Discussion List
 
 Anyone interested in open source web accessibility inspection and evaluation tools is welcome to join.

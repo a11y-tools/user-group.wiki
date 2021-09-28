@@ -1,4 +1,5 @@
 ## Based on introductions
+* Clarifications of roles with respect to accessibility evaluation
 
 ## User research related
 * What tools are people using that they find useful?

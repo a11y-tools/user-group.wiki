@@ -7,6 +7,7 @@ Zoom Link
 ## Agenda
 * Introductions
 * Purpose of Group
+* Questions and additions to agenda
 * Announcements
   * Updates OpenAjax evaluation library
 

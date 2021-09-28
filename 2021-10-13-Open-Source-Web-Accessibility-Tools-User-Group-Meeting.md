@@ -2,7 +2,7 @@
 
 **Time:** 2:00pm Central Daylight Time USA (Chicago Local Time)
 
-[Zoom Link]()
+Zoom Link
 
 ## Agenda
 * Introductions

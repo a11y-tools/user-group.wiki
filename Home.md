@@ -32,8 +32,8 @@ NOTE: Future announcements will use the following [Open Source Web Accessibility
 
 ## Meetings
 
-* [2021 10 13 Open Source Web Accessibility Tools User Group Meeting](https://github.com/a11y-tools/user-group/wiki/2021-10-13-Open-Source-Web-
-* [2021 09 15 Open Source Web Accessibility Tools User Group Meeting](https://github.com/a11y-tools/user-group/wiki/2021-09-15-Open-Source-Web-Accessibility-Tools-User-Group-Meeting)
+* [2021 10 13 Open Source Web Accessibility Tools User Group Meeting](wiki/2021-10-13-Open-Source-Web-Accessibility-Tools-User-Group-Meeting)
+* [2021 09 15 Open Source Web Accessibility Tools User Group Meeting](wiki/2021-09-15-Open-Source-Web-Accessibility-Tools-User-Group-Meeting)
 * [2021 07 14 Open Source Web Accessibility Tools User Group Meeting](wiki/2021-07-14-Open-Source-Web-Accessibility-Tools-User-Group-Meeting)
 * [2021 05 12 Open Source Web Accessibility Tools User Group Meeting](wiki/2021-05-12-Open-Source-Web-Accessibility-Tools-User-Group-Meeting)
 * [2021 04 14 Open Source Web Accessibility Tools User Group Meeting](wiki/2021-04-14-Open-Source-Web-Accessibility-Tools-User-Group-Meeting)

@@ -6,7 +6,7 @@
 
 ## Agenda
 * Introductions
-* Review Purpose of Group
+* Review purpose of group
 * Questions and additions to agenda
 * Announcements
   * Updates OpenAjax evaluation library in FAE and AInspector WCAG

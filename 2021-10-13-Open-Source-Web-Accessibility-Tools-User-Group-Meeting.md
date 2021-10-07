@@ -6,8 +6,11 @@
 
 ## Agenda
 * Introductions
-* Purpose of Group
+* Review Purpose of Group
 * Questions and additions to agenda
 * Announcements
-  * Updates OpenAjax evaluation library
+  * Updates OpenAjax evaluation library in FAE and AInspector WCAG
+
+
+[Group Home Page](https://github.com/a11y-tools/user-group/wiki/)
 

@@ -10,7 +10,7 @@
 * Questions and additions to agenda
 * Announcements
   * Updates OpenAjax evaluation library in [FAE](https://fae.disability.illinois.edu) and [AInspector WCAG for Firefox](https://addons.mozilla.org/en-US/firefox/addon/ainspector-wcag/)
-  * SkipTo extension updated to v2.2.0 for both Chrome and Firefox
+  * [SkipTo extension](https://skipto.github.io) updated to v2.2.0 for both Chrome and Firefox
 
 
 [Group Home Page](https://github.com/a11y-tools/user-group/wiki/)

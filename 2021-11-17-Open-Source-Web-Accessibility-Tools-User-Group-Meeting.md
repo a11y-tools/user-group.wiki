@@ -8,7 +8,7 @@
 * Introductions
 * Announcements
   * No meeting in December
-* Questions from members of the user group about tools
-* Explore how accessibility information is used and communicated
+* Questions or comments from members of the user group about tools
+* Discuss how accessibility information is gathered, used and shared
 
 [Group Home Page](https://github.com/a11y-tools/user-group/wiki/)

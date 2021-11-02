@@ -1,0 +1,12 @@
+**Date:** 17 November 2021
+
+**Time:** 2:00pm Central Daylight Time USA (Chicago Local Time)
+
+[Zoom Link](https://illinois.zoom.us/j/81505123700?pwd=WFowQjluY095ZFFDc25NRWJjNnJUUT09)
+
+## Agenda
+* Introductions
+* Questions from members of the user group about tools
+* Explore how accessibility information is used and communicated
+
+[Group Home Page](https://github.com/a11y-tools/user-group/wiki/)

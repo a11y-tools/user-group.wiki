@@ -8,6 +8,7 @@
 * Introductions
 * Announcements
   * No meeting in December
+* Demonstration of AInspector WCAG
 * Questions or comments from members of the user group about tools
 * Discuss how accessibility information is gathered, used and shared
 

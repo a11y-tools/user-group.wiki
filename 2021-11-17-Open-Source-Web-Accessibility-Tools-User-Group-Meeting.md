@@ -6,6 +6,8 @@
 
 ## Agenda
 * Introductions
+* Announcements
+  * No meeting in December
 * Questions from members of the user group about tools
 * Explore how accessibility information is used and communicated
 

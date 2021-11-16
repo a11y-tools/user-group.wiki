@@ -7,7 +7,6 @@
 ## Agenda
 * Introductions
 * Announcements
-  * No meeting in December
 * Looking for reviewers for messaging on new rules
 * Demonstration of AInspector WCAG
 * Questions or comments from members of the user group about tools

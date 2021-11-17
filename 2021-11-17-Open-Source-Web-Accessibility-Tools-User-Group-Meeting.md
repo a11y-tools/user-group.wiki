@@ -18,3 +18,5 @@
 * Discussed the changes to the AInspector WCAG and to the evaluation library
 * Discussed [React ARIA](https://react-spectrum.adobe.com/react-aria/) from Adobe, a library that provides accessibility information
 * Discussed accessibility feedback for the Illinois custom component library
+  * Use of automated feedback on accessibility
+  * Documenting accessibility consideration in documentation 

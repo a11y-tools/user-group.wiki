@@ -20,3 +20,4 @@
 * Discussed accessibility feedback for the Illinois custom component library
   * Use of automated feedback on accessibility
   * Documenting accessibility consideration in documentation 
+* Discussed ARIA APG disclosure

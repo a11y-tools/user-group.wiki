@@ -10,7 +10,10 @@
 
 ## Agenda
 * Introductions
-* Long term interest in using FAE.
+* Current state of FAE
+* Long term interest in using Functional Accessibility Evaluator (FAE):
+  * [Institutional Version of FAE](https://fae.illinois.edu).
+  * [Self-Registration Version of FAE](https://fae.disability.illinois.edu).
 * Hosting options.
 * Maintenance and updating of FAE.
 * Resources available for hosting and support.

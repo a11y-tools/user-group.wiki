@@ -11,7 +11,7 @@
 ## Agenda
 * Introductions
 * Current state of FAE
-* Long term interest in using Functional Accessibility Evaluator (FAE):
+* Long term interest in using Functional Accessibility Evaluator (FAE) hosted by University of Illinois:
   * [Institutional Version of FAE](https://fae.illinois.edu).
   * [Self-Registration Version of FAE](https://fae.disability.illinois.edu).
 * Hosting options.

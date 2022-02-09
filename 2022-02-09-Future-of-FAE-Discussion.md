@@ -17,7 +17,7 @@
   * Running an instance of FAE for campus (Keith Hays)
   * What does it mean to provide a home for FAE (Nick)
 * Unizen interest
-* Greg questions related to Unizen:
+* Greg questions related to Unizen (From E-mail):
   * What would be the responsibility of Unizin?
   * Are there enhancements to be made for this tool?
   * Who would be responsible for adding more functionality or Accessibility information into the codebase?

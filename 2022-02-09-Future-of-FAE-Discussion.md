@@ -25,5 +25,11 @@
 * Unizen
   * Shifted from development to being a broker
   * Illinois is not a Unizen campus
+* Parts of the project
+  * Evaluation library
+  * AInspector WCAG
+  * FAE
+  * FAE Auditor
+
  
 

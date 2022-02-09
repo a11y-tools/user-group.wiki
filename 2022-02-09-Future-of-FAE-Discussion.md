@@ -8,7 +8,7 @@
 
 **Password:** 430460
 
-## Agenda
+## Agenda/Notes
 * Create agenda
 * Goals
   * Spec sheet of FAE, and a copy running locally (Todd)
@@ -33,9 +33,10 @@
 
 ## Next Steps
 * Continuity of services for current users
-* Unizen as a potential broker
+* Unizen or BTAA as a potential broker
 * What is the market for Unizen or BigTen offering
 * Educational resources
+* BTAA ownership of the rules 
 
 
 

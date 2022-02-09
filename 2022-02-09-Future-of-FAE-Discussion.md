@@ -10,4 +10,17 @@
 
 ## Agenda
 * Create agenda
+* Goals
+  * Spec sheet of FAE, and a copy running locally (Todd)
+  * Progress on goals (Greg)
+  * How to approach Unizen (Phillip)
+  * Running an instance of FAE for campus (Keith Hays)
+  * What does it mean to provide a home for FAE (Nick)
 * Unizen interest
+* Greg questions related to Unizen:
+  * What would be the responsibility of Unizin?
+  * Are there enhancements to be made for this tool?
+  * Who would be responsible for adding more functionality or Accessibility information into the codebase?
+  * Would Unizin only be responsible for tech support?
+  * Do we have any idea of Big Ten peers and their use of this and how many want to find a home for it?
+

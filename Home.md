@@ -32,6 +32,7 @@ NOTE: Future announcements will use the following [Open Source Web Accessibility
 
 ## Meetings
 
+* [2022  02 23 Open Source Web Accessibility Tools User Group Meeting](wiki/2022-02-23-Open-Source-Web-Accessibility-Tools-User-Group-Meeting)
 * [2022 02 09 Future of FAE Discussion](wiki/2022-02-09-Future-of-FAE-Discussion)
 * [2022 01 26 Future of FAE Discussion](wiki/2022-01-26-Future-of-FAE-Discussion)
 * [2021 11 17 Open Source Web Accessibility Tools User Group Meeting](wiki/2021-11-17-Open-Source-Web-Accessibility-Tools-User-Group-Meeting)

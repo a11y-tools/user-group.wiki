@@ -10,7 +10,7 @@
 
 ## Agenda/Notes
 * Sponsorship for FAE
-* Sponsorship got the Evaluation Library
+* Sponsorship for the Evaluation Library
 * Naming the evaluation library
 * Creating a Github Organization for Evaluation Library
 * Road map for Evaluation Library and FAE 

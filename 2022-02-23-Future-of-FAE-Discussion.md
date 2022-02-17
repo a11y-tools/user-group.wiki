@@ -8,7 +8,7 @@
 
 **Password:** 626144
 
-## Agenda/Notes
+## Agenda
 * Sponsorship for FAE
 * Sponsorship for the Evaluation Library
 * Naming the evaluation library

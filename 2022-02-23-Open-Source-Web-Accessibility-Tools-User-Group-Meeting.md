@@ -12,3 +12,9 @@
 * Creating a Github Organization for Evaluation Library
 * AInspector 2.0 Overview
 * Road map for Evaluation Library and FAE
+
+Discuss Priorities
+* Sponsorship for FAE
+* Sponsorship got the Evaluation Library
+* Some confusion of the name of the evaluation library
+ 

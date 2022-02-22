@@ -11,6 +11,8 @@
 ## Agenda
 * Sponsorship for FAE
 * Sponsorship for the Evaluation Library
+  * FAE and AInspector are consumers of the library
+  * AInspector has a host in Mozilla
 * What does sponsorship mean? 
   * Hosting FAE
   * Resources for maintenance and development

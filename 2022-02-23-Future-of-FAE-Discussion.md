@@ -14,12 +14,12 @@
   * Hosting an institutional version (shibolleth) available to BTAA members
   * Hosting publicly available versions (self-registration) as resources permit
   * Resources for maintenance and development
-  * Group to guide features and development
+  * Steering committee to guide features and development
 * Sponsorship for the Evaluation Library
   * Development resources for keeping the rules up to date
   * Training and documentation
   * Communications and marketing
-  * Group to guide features and development
+  * Steering committee to guide features and development
 * Notes re. sponsorships 
   * FAE and AInspector are consumers of the library
   * AInspector has a host in Mozilla

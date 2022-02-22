@@ -11,6 +11,7 @@
 ## Agenda
 * Sponsorship for FAE
 * Sponsorship for the Evaluation Library
+* What does sponsorship mean? 
 * Naming the evaluation library
 * Creating a Github Organization for Evaluation Library
 * Road map for Evaluation Library and FAE 

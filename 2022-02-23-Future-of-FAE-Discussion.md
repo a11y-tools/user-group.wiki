@@ -9,14 +9,18 @@
 **Password:** 626144
 
 ## Agenda
+* Regarding sponsorship for FAE and the Evaluation Library, what does sponsorship success look like?
 * Sponsorship for FAE
-* Sponsorship for the Evaluation Library
-  * FAE and AInspector are consumers of the library
-  * AInspector has a host in Mozilla
-* What does sponsorship mean? 
-  * Hosting FAE
+  * Hosting a publicly available version of FAE with slightly increased quotas for storing reports
   * Resources for maintenance and development
   * Group to guide features and development
+* Sponsorship for the Evaluation Library
+  * Development resources for keeping the rules up to date
+  * Documentation, communications, possibly marketing?
+  * Group to guide features and development
+* Notes re. sponsorships 
+  * FAE and AInspector are consumers of the library
+  * AInspector has a host in Mozilla
 * Naming the evaluation library
 * Creating a Github Organization for Evaluation Library
 * Road map for Evaluation Library and FAE 

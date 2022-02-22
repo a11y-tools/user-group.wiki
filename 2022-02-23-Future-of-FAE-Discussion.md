@@ -22,7 +22,7 @@
   * Steering committee to guide features and development
 * Notes re. sponsorships 
   * FAE and AInspector are consumers of the library
-  * AInspector has a host in Mozilla
+  * AInspector has a host in Mozilla; easier to maintain than FAE
   * Increasing quotas for storing reports in FAE would make it more useful
 * Naming the evaluation library
 * Creating a Github Organization for Evaluation Library

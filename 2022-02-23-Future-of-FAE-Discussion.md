@@ -17,7 +17,8 @@
   * Group to guide features and development
 * Sponsorship for the Evaluation Library
   * Development resources for keeping the rules up to date
-  * Training, documentation, communications and marketing
+  * Training and documentation
+  * Communications and marketing
   * Group to guide features and development
 * Notes re. sponsorships 
   * FAE and AInspector are consumers of the library

@@ -11,7 +11,8 @@
 ## Agenda
 * Regarding sponsorship for FAE and the Evaluation Library, what does sponsorship success look like?
 * Sponsorship for FAE
-  * Hosting a publicly available version of FAE with slightly increased quotas for storing reports
+  * Hosting an institutional version (shibolleth) available to BTAA members
+  * Hosting publicly available versions (self-registration) as resources permit
   * Resources for maintenance and development
   * Group to guide features and development
 * Sponsorship for the Evaluation Library
@@ -21,6 +22,7 @@
 * Notes re. sponsorships 
   * FAE and AInspector are consumers of the library
   * AInspector has a host in Mozilla
+  * Increasing quotas for storing reports in FAE would make it more useful
 * Naming the evaluation library
 * Creating a Github Organization for Evaluation Library
 * Road map for Evaluation Library and FAE 

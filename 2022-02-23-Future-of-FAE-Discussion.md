@@ -12,6 +12,9 @@
 * Sponsorship for FAE
 * Sponsorship for the Evaluation Library
 * What does sponsorship mean? 
+  * Hosting FAE
+  * Resources for maintenance and development
+  * Group to guide features and development
 * Naming the evaluation library
 * Creating a Github Organization for Evaluation Library
 * Road map for Evaluation Library and FAE 

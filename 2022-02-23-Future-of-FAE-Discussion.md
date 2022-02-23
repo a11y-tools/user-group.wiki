@@ -14,6 +14,7 @@
   * BTAA would promote it as a trusted evaluation and learning tool
   * Available to everyone
   * Support maintenance and development
+  * Promotion and training
 * Sponsorship for FAE
   * Hosting an institutional version (shibolleth) available to BTAA members
   * Hosting publicly available versions (self-registration) as resources permit

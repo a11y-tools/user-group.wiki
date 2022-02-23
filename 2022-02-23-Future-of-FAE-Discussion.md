@@ -11,6 +11,9 @@
 ## Agenda
 * Introductions
 * Regarding sponsorship for FAE and the Evaluation Library, what does sponsorship success look like?
+  * BTAA would promote it as a trusted tool
+  * Available to everyone
+  * Support maintenance and development
 * Sponsorship for FAE
   * Hosting an institutional version (shibolleth) available to BTAA members
   * Hosting publicly available versions (self-registration) as resources permit

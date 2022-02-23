@@ -17,6 +17,7 @@
   * Promotion and training
   * Distributed responsibility
   * U Illinois hosting in the short term
+  * Steering committee
 * Sponsorship for FAE
   * Hosting an institutional version (shibolleth) available to BTAA members
   * Hosting publicly available versions (self-registration) as resources permit

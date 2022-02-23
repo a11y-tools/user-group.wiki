@@ -35,3 +35,20 @@
 * Naming the evaluation library
 * Creating a Github Organization for Evaluation Library
 * Road map for Evaluation Library and FAE 
+
+## Notes
+
+### Potential Steering Committee Members
+* Kim Collins, Illinois
+* Jon Gunderson, Illinois (Initial Chair)
+* Greg Hanley, Indiana
+* Keith Hays, Illinois
+* Nicholas Hoyt, Illinois
+* Ja Eun Ku, UIC
+* Lori Lane, Illinois
+* Mark McCarthy, Illinois
+* Radhika Reddy, UIC 
+* Todd Weissenberger, Iowa
+* Phillip Voorhees, Penn State
+
+

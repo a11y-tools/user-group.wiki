@@ -19,7 +19,8 @@
 1. Current roadmap for tool development for June 2020
     1. AInspector for Firefox
         * Version 2.0 has already been released
-    1. OpenA11y Evaluation Library (new proposed name)
+        * Update AInspector with changes in the evaluation library
+    1. OpenA11y Evaluation Library ("OpenA11y" is new proposed name)
         * Refactor evaluation library to use modern JS coding techniques
         * Create a public website documenting the rules and other support materials
         * Update rules to support new WCAG 2.1 A AA requirements
@@ -28,6 +29,6 @@
         * Setup a "docker" instance to support FAE development and deployment
         * Update UI and export features for compatibility with new AInspector features
         * Update Django, Python and JS libraries to use latest versions 
-1. Creation of working groups to support initial goals 
+1. Creation of working groups to support implementation of initial goals 
 1. Discussion of name for group
 1. Meeting schedule and communication

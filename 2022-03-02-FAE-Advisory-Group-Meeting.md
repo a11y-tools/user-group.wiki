@@ -8,14 +8,15 @@
 
 **Password:** 001279
 
-## Draft Agenda
-1. Review the mission of the group:
-    "The purpose of the group is to support the continuation of the FAE services and to an explore a sustainable model for future development of FAE and the associated evaluation library."
+## Agenda
+1. Draft initial mission statement for the group:
+    * "The mission of the group is to support the continuation of the FAE services and to an explore a sustainable model for future development of FAE and the associated evaluation library."
 1. Discussion of the initial goals of the group
     1. Continuing the current FAE Service
     1. Making FAE Auditor Service available
-    1. Making the evaluation library 
-1. Current roadmap for tool development
+    1. Making the evaluation library rules and support resources publicly available
+    1. Identify potential sponsors for long term support of the tools
+1. Current roadmap for tool development for June 2020
     1. AInspector for Firefox
         * Version 2.0 has already been released
     1. OpenA11y Evaluation Library (new proposed name)
@@ -28,5 +29,5 @@
         * Update UI and export features for compatibility with new AInspector features
         * Update Django, Python and JS libraries to use latest versions 
 1. Creation of working groups to support initial goals 
-1. Name for the group "FAE Advisory Group"
-1. Meeting schedule 
+1. Discussion of name for group
+1. Meeting schedule and communication

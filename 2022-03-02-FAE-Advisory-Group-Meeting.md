@@ -9,6 +9,12 @@
 **Password:** 001279
 
 ## Draft Agenda
+1. Review the mission of the group:
+    "The purpose of the group is to support the continuation of the FAE services and to an explore a sustainable model for future development of FAE and the associated evaluation library."
+1. Discussion of the initial goals of the group
+    1. Continuing the current FAE Service
+    1. Making FAE Auditor Service available
+    1. Making the evaluation library 
 1. Current roadmap for tool development
     1. AInspector for Firefox
         * Version 2.0 has already been released
@@ -21,10 +27,6 @@
         * Setup a "docker" instance to support FAE development and deployment
         * Update UI and export features for compatibility with new AInspector features
         * Update Django, Python and JS libraries to use latest versions 
-2. Creation of working groups to support initial goals 
-3. Discussion of the initial goals of the group
-    1. Continuing the current FAE Service
-    1. Making FAE Auditor Service available
-    1. Making the evaluation library 
-4. Name for the group "FAE Advisory Group"
-4. Meeting schedule 
+1. Creation of working groups to support initial goals 
+1. Name for the group "FAE Advisory Group"
+1. Meeting schedule 

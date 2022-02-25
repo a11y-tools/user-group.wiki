@@ -30,5 +30,7 @@
         * Update UI and export features for compatibility with new AInspector features
         * Update Django, Python and JS libraries to use latest versions 
 1. Creation of working groups to support implementation of initial goals 
-1. Discussion of name for group
+1. Discussion of name for group, here are some potential names:
+    * "FAE Advisory Group"
+    * "Open Accessibility Tools Advisory Group"
 1. Meeting schedule and communication

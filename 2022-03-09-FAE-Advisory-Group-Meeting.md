@@ -16,7 +16,7 @@
     1. Making FAE Auditor Service available
     1. Making the evaluation library rules and support resources publicly available
     1. Identify potential sponsors for long term support of the tools
-1. Current roadmap for tool development for June 2020
+1. Current roadmap for tool development to be completed by June 2022
     1. AInspector for Firefox
         * Version 2.0 has already been released
         * Update AInspector with changes in the evaluation library

@@ -7,3 +7,24 @@
 **Meeting ID:** 881 5032 6946
 
 **Password:** 001279
+
+## Draft Agenda
+1. Current roadmap for tool development
+  * AInspector for Firefox
+    * Version 2.0 has already been released
+  * OpenA11y Evaluation Library (new proposed name)
+    * Refactor evaluation library to use modern JS coding techniques
+    * Create a public website documenting the rules and other support materials
+    * Update rules to support new WCAG 2.1 A AA requirements
+    * Update references to latest resources
+  * Functional Accessibility Evaluator
+    * Setup a "docker" instance to support FAE development and deployment
+    * Update UI and export features for compatibility with new AInspector features
+    * Update Django, Python and JS libraries to use latest versions 
+1. Creation of working groups to support initial goals 
+1. Discussion of the initial goals of the group
+  * Continuing the current FAE Service
+  * Making FAE Auditor Service available
+  * Making the evaluation library 
+1. Name for the group "FAE Advisory Group"
+1. Meeting schedule 

@@ -10,8 +10,7 @@
 
 ## Agenda
 * Introductions
-* Installing the Beta Version
-* Demonstration of [AInspector 2.0](https://github.com/ainspector/firefox-ainspector-wcag)
+* Demonstration of [AInspector 2.0 Beta 1](https://addons.mozilla.org/en-US/firefox/addon/ainspector-wcag/)
 * Future of FAE Service
 * Evaluation library updates
 

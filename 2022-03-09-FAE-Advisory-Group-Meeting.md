@@ -33,4 +33,5 @@
 1. Discussion of name for group, here are some potential names:
     * "FAE Advisory Group"
     * "Open Accessibility Tools Advisory Group"
+    * "OpenA11y Advisor Group"
 1. Meeting schedule and communication

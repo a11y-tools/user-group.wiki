@@ -29,7 +29,7 @@
         * Setup a "docker" instance to support FAE development and deployment
         * Update UI and export features for compatibility with new AInspector features
         * Update Django, Python and JS libraries to use latest versions 
-1. Creation of working groups to support implementation of initial goals 
+1. Creation of sub groups to support implementation of initial goals 
     * Evaluation library update working group
     * FAE update and hosting working group
     * AInspector (Browser addon) working group

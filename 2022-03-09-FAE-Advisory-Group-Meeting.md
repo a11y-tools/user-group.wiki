@@ -10,7 +10,7 @@
 
 ## Agenda
 1. Review initial mission statement for the group:
-    * "The mission of the group is to support the continuation of the FAE services and to an explore a sustainable model for future development of FAE and the associated evaluation library."
+    * "The mission of the group is to support the continuation of the FAE services and to explore a sustainable model for future development of FAE and the underlying OpenA11y evaluation library."
 1. Discussion of the initial goals of the group
     1. Continuing the current FAE Service
     1. Making FAE Auditor Service available

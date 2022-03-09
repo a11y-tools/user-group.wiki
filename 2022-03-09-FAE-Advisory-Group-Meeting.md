@@ -9,6 +9,7 @@
 **Password:** 001279
 
 ## Agenda
+1. Introductions
 1. Review initial mission statement for the group:
     * "The mission of the group is to support the continuation of the FAE services and to explore a sustainable model for future development of FAE and the underlying OpenA11y Evaluation Library."
 1. Discussion of the initial goals of the group

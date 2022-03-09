@@ -32,8 +32,16 @@
         * Update Django, Python and JS libraries to use latest versions 
 1. Creation of sub groups to support implementation of initial goals 
     * Evaluation library update working group
+        * Bruce Baker
+        * T.M. Weisssenberger
+        * Nicholas Hoyt
+        * Lori Lane
     * FAE update and hosting working group
+        * Keith Hays
+        * Nicholas Hoyt
+        * Radhika Shah Reddy 
     * AInspector (Browser addon) working group
+        
     * FAE Auditor working group
 
 1. Meeting schedule and communication

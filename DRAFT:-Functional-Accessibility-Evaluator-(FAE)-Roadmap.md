@@ -28,4 +28,4 @@ FAE is a web application based on OpenA11y Evaluation Library (Javascript), Pyth
    * Maximum number of pages: 25
    * Maximum depth: 3
 1. Future development of features for FAE.  The FAE Advisory committee was created to consider development possibilities.
-1. The use of the FAE subscription funds in a DRES account, approximately 5,000.  
+1. The use of the FAE subscription funds in a DRES account, approximately $25,000.  

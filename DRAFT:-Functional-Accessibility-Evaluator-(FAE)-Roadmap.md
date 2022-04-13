@@ -1,4 +1,4 @@
-The Functional Accessibility Evaluator (FAE) roadmap is a  plan of action for maintaining the FAE Service at Illinois after the current Service Manager, Jon Gunderson, retires at the end of June 2022.  The FAE advisory committee was formed to explore how the service could be continue and this roadmap is the plan the group discussed. It should be noted that FAE is an open source 
+The [Functional Accessibility Evaluator](https://fae.disability.illinois.edu) (FAE) roadmap is a  plan of action for maintaining the FAE Service at Illinois after the current Service Manager, Jon Gunderson, retires at the end of June 2022.  The [FAE advisory committee](https://github.com/a11y-tools/user-group/wiki/2022-03-09-FAE-Advisory-Group-Meeting) was formed to explore how the service could be continue and this roadmap is the plan the group discussed. It should be noted that [FAE is an open source](https://github.com/opena11y/fae) 
 software project and that anyone is free to run their own instance of the software.
 
 ## New Service Manager

@@ -2,7 +2,7 @@ The [Functional Accessibility Evaluator](https://fae.disability.illinois.edu) (F
 software project and that anyone is free to run their own instance of the software.
 
 ## New Service Manager
-[Keith Hays](https://illinois.edu/resources/website/accessibility.html), the ADA IT Accessibility Coordinator in the Office of Diversity, Equity and Inclusion has agreed to be the new Service Manager and will monitor the service availability and will coordinate any service updates, when and if they become available.  He will continue as the service manager until:
+[Keith Hays](https://illinois.edu/resources/website/accessibility.html), the ADA IT Accessibility Coordinator in the [Office of Diversity, Equity and Inclusion](https://diversity.illinois.edu/about/office-for-access-equity/) has agreed to be the new Service Manager and will monitor the service availability and will coordinate any service updates, when and if they become available.  He will continue as the service manager until:
 1. The service becomes unsustainable for the available resources.
 1. Usage declines to a point that it is not providing a value to the accessibility community.
 1. A new service manager is identified to continue the service.

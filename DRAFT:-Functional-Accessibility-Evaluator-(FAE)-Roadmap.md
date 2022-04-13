@@ -7,16 +7,19 @@ software project and that anyone is free to run their own instance of the softwa
 1. Usage declines to a point that it is not providing a value to the accessibility community.
 1. A new service manager is identified to continue the service.
 
+After the service manager hand-off Disability Resources and Education Services and the College of Applied Health Sciences will no loner have any responsibility for the availability of the service.
+
 ## Subscriptions
 When a user creates an account on FAE they are registered for a free account.  Prior to June 2021 users had the option of purchasing a subscription to allow a higher level of service, which includes a higher number of archived reports, permanent reports, maximum number of pages and depth of spidering.  The revenue was used to support the FAE service and development.    With the impending retirement of the current service manager the subscription option was suspended in June 2021 to evaluate the future of the service at Illinois.  Keith Hays, as the new service manager, stated that he would not like to restart the subscription option at this time.
 
 ## Updates to FAE before July 1st, 2020
 FAE is a web application based on OpenA11y Evaluation Library (Javascript), Python, Django, Postgres and Java technologies and requires periodic maintenance to insure its reliability and security.  In order to make FAE as reliable and secure as possible before the hand-off to Keith Hays the following maintenance is planned:
-* Update the OpenA11y Evaluation Library to Version 2.0
-* Update Django to version 3.2
-* Update Python to 3.9
-* Update Postgres to at least version 14.x
-* Configure FAE to use either Docker or Kubernetes for software development and deployment
+* Update the OpenA11y Evaluation Library to Version 2.0.
+* Update Django to version 3.2.
+* Update Python to 3.9.
+* Update Postgres to at least version 14.x.
+* Configure FAE to use either Docker or Kubernetes for software development and deployment.
+* Updated the templates to reflect the new owners of the service and acknowledging the previous service owners.
 
 ## Other Issues
 1. Changing the limits for the free account, the current limits are:

@@ -20,6 +20,7 @@ FAE is a web application based on OpenA11y Evaluation Library (Javascript), Pyth
 * Update Django to version 3.2.
 * Update Python to 3.9.
 * Update Postgres to at least version 14.x.
+* Update HTMLUnit to latest version.
 * Configure FAE to use either Docker or Kubernetes for software development and deployment.
 * Updated the templates to reflect the new owners of the service and acknowledging the previous service owners.
 

@@ -1,10 +1,13 @@
-The Functional Accessibility Evaluator (FAE) roadmap is a  plan of action for maintaining the FAE Service at Illinois after the current Service Manager, Jon Gunderson, retires at the end of June 2022.  The FAE advisory committee was formed to explore how the service could be continue and this roadmap is the plan the group discussed. It should be noted that FAE is an open source software project and that anyone is free to run their own instance of the software.
-New Service Manager
+The Functional Accessibility Evaluator (FAE) roadmap is a  plan of action for maintaining the FAE Service at Illinois after the current Service Manager, Jon Gunderson, retires at the end of June 2022.  The FAE advisory committee was formed to explore how the service could be continue and this roadmap is the plan the group discussed. It should be noted that FAE is an open source 
+software project and that anyone is free to run their own instance of the software.
+
+## New Service Manager
 Keith Hays, the ADA IT Accessibility Coordinator in the Office of Diversity, Equity and Inclusion has agreed to be the new Service Manager and will monitor the service availability and will coordinate any service updates, when and if they become available.  He will continue as the service manager until:
-The service becomes unsustainable for the available resources.
-Usage declines to a point that it is not providing a value to the accessibility community.
-A new service manager is identified to continue the service.
-Subscriptions
+1. The service becomes unsustainable for the available resources.
+1. Usage declines to a point that it is not providing a value to the accessibility community.
+1. A new service manager is identified to continue the service.
+
+##Subscriptions
 When a user creates an account on FAE they are registered for a free account.  Prior to June 2021 users had the option of purchasing a subscription to allow a higher level of service, which includes a higher number of archived reports, permanent reports, maximum number of pages and depth of spidering.  The revenue was used to support the FAE service and development.    With the impending retirement of the current service manager the subscription option was suspended in June 2021 to evaluate the future of the service at Illinois.  Keith Hays, as the new service manager, stated that he would not like to restart the subscription option at this time.
 Updates to FAE before July 1st, 2020
 FAE is a web application based on OpenA11y Evaluation Library (Javascript), Python, Django, Postgres and Java technologies and requires periodic maintenance to insure its reliability and security.  In order to make FAE as reliable and secure as possible before the hand-off to Keith Hays the following maintenance is planned:

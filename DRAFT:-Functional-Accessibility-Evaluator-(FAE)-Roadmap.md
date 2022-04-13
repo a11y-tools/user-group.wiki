@@ -20,9 +20,9 @@ FAE is a web application based on OpenA11y Evaluation Library (Javascript), Pyth
 
 ## Other Issues
 1. Changing the limits for the free account, the current limits are:
-1. * Maximum archived reports: 10
-1. * Number of permanent reports: 5
-1. * Maximum number of pages: 25
-1. * Maximum depth: 3
+   * Maximum archived reports: 10
+   * Number of permanent reports: 5
+   * Maximum number of pages: 25
+   * Maximum depth: 3
 1. Future development of features for FAE.  The FAE Advisory committee was created to consider development possibilities.
 1. The use of the FAE subscription funds in a DRES account, approximately 5,000.  

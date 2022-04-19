@@ -32,3 +32,11 @@ FAE is a web application based on OpenA11y Evaluation Library (Javascript), Pyth
    * Maximum depth: 3
 1. Future development of features for FAE.  The FAE Advisory committee was created to consider development possibilities.
 1. The use of the FAE subscription funds in a DRES account, approximately $25,000.  
+
+## Status of the Roadmap
+The roadmap is still being reviewed by:
+* Keith Hays, ADA IT Coordinator
+* Allison Kushner, ADA Coordinator and Director of the ADA Division
+* Nizam Arain, Associate Vice Chancellor for Access and Equity
+* Kim Collins, Director of DRES
+* Cheryl Hanley, Dean of the College of Applied Health Sciences.

@@ -9,6 +9,7 @@
 **Password:** 922001
 
 ## Agenda
+1. Review agenda and prioritize items
 1. Update on refactoring of OpenA11y Evaluation Library
 1. Update on AInspector for Firefox 2.1
 1. Update on support for current instance of FAE

@@ -11,7 +11,7 @@
 ## Agenda
 1. Update on refactoring of OpenA11y Evaluation Library
 1. Update on AInspector for Firefox 2.1
-1. Future Work items for FAE 
+1. Future work items for FAE 
     * Update evaluation library
         * Update fae-util to use new evaluation library APIs
         * Update populate scripts and Django models to support the changes in Rule object  

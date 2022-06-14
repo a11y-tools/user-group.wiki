@@ -19,4 +19,4 @@
     * Update Django/Python
     * Support Docker or Kubernetes for deployment and development 
 1. Resources available from Illinois: ~20K
-1. Leadership of the group
+1. Leadership of the group and future meetings

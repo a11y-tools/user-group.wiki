@@ -11,7 +11,7 @@
 ## Agenda
 1. Update on refactoring of OpenA11y Evaluation Library
 1. Update on AInspector for Firefox 2.1
-1. Update on support foe current instance of FAE
+1. Update on support for current instance of FAE
 1. Future work items for FAE 
     * Update evaluation library
         * Update fae-util to use new evaluation library APIs

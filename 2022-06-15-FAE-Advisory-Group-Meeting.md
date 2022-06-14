@@ -16,7 +16,7 @@
     * Update evaluation library
         * Update fae-util to use new evaluation library APIs
         * Update scripts that populate rule information and Django models to support the changes in Rule and Ruleset objects  
-        * Update the import scripts to support new rule object
+        * Update the import scripts that transfers information from fae-util to Django database
     * Update Django/Python
     * Support Docker or Kubernetes for deployment and development 
 1. Resources available from Illinois: ~$20K

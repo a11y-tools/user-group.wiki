@@ -15,7 +15,7 @@
 1. Future work items for FAE 
     * Update evaluation library
         * Update fae-util to use new evaluation library APIs
-        * Update populate scripts and Django models to support the changes in Rule object  
+        * Update scripts populate rule information and Django models to support the changes in Rule object  
         * Update the import scripts to support new rule object
     * Update Django/Python
     * Support Docker or Kubernetes for deployment and development 
